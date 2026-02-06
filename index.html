@@ -1,0 +1,77 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic-Tac-Toe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Classic match</p>
+        <h1>Tic-Tac-Toe</h1>
+        <p class="sub">Play best of infinity. Reset anytime.</p>
+      </div>
+      <div class="score">
+        <div class="card">
+          <span>Player X</span>
+          <strong id="score-x">0</strong>
+        </div>
+        <div class="card">
+          <span>Draws</span>
+          <strong id="score-d">0</strong>
+        </div>
+        <div class="card">
+          <span>Player O</span>
+          <strong id="score-o">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="mode">
+        <div>
+          <div class="label">Mode</div>
+          <div class="mode-text" id="mode-text">Select a mode to start</div>
+        </div>
+        <div class="mode-actions">
+          <button id="mode-2p" class="btn">2 Players</button>
+          <button id="mode-ai" class="btn ghost">Vs AI</button>
+        </div>
+      </div>
+
+      <div class="status">
+        <div id="turn-indicator" class="turn">X</div>
+        <div>
+          <div class="label">Turn</div>
+          <div id="status-text" class="status-text">Player X, make your move</div>
+        </div>
+      </div>
+
+      <div class="board" id="board" aria-label="Tic Tac Toe board" role="grid">
+        <button class="cell" data-index="0" aria-label="Cell 1" role="gridcell"></button>
+        <button class="cell" data-index="1" aria-label="Cell 2" role="gridcell"></button>
+        <button class="cell" data-index="2" aria-label="Cell 3" role="gridcell"></button>
+        <button class="cell" data-index="3" aria-label="Cell 4" role="gridcell"></button>
+        <button class="cell" data-index="4" aria-label="Cell 5" role="gridcell"></button>
+        <button class="cell" data-index="5" aria-label="Cell 6" role="gridcell"></button>
+        <button class="cell" data-index="6" aria-label="Cell 7" role="gridcell"></button>
+        <button class="cell" data-index="7" aria-label="Cell 8" role="gridcell"></button>
+        <button class="cell" data-index="8" aria-label="Cell 9" role="gridcell"></button>
+      </div>
+
+      <div class="actions">
+        <button id="reset-round" class="btn">Reset Round</button>
+        <button id="reset-all" class="btn ghost">Reset Scores</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
